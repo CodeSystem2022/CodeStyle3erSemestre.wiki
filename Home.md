@@ -1,6 +1,6 @@
 ## Welcome to the CodeStyle3erSemestre wiki!
 
-![](https://pps.whatsapp.net/v/t61.24694-24/306914920_3119569758263783_5522531281926492822_n.jpg?ccb=11-4&oh=01_AdS9xby-rSFDOHjVuYx3uFpg-F6dD8oFNxOW-YGOi1htpA&oe=6494EAE3)
+![](https://raw.githubusercontent.com/CodeSystem2022/CodeStyle3erSemestre/main/asets/Make%20your%20README.png)
 
 ***
 
