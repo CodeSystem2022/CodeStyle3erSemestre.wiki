@@ -7,10 +7,10 @@
 **DESCRIPCIÓN**
 
 ***
-### Queremos compartir en nuestro Wiki un poco de la organización que llevamos a cabo como Equipo:
+### Queremos compartir en nuestra Wiki un poco de la organización que llevamos a cabo como Equipo:
 
-Utilizamos la metodología **SCRUM** creando proyectos dentro de GitHub. 
-Contamos con un Scrum Master cada dos semanas que designa cada una de las tareas a los participantes
+Utilizamos el marco de trabajo **SCRUM** creando proyectos dentro de GitHub. 
+Designamos un Scrum Master cada dos semanas que designa cada una de las tareas en el Kanban a los participantes para las clases de Laboratorio 3 y Programación 3.
 
 Seguimos las clases del profesor Ariel Betancud y las subimos, cada miembro del equipo trabaja en su rama.
 
@@ -20,7 +20,7 @@ Seguimos las clases del profesor Ariel Betancud y las subimos, cada miembro del 
 * Python
 * JavaScript
 
-Actualmente estamos utilizando PostgreSQL como base de dato
+Actualmente estamos utilizando PostgreSQL como base de datos
 
 ***
 ### Integrantes de CodeStyle:
