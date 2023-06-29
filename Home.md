@@ -20,7 +20,8 @@ Seguimos las clases del profesor Ariel Betancud y las subimos, cada miembro del 
 * Python
 * JavaScript
 
-Actualmente estamos utilizando PostgreSQL como base de datos
+Actualmente estamos utilizando PostgreSQL como base de datos en las tareas de Python.
+En Java estamos trabajando con MySQL como base de datos.
 
 ***
 ### Integrantes de CodeStyle:
